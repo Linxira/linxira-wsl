@@ -53,7 +53,7 @@ jobs:
           docker run --rm --privileged \
             -e VERSION="$VERSION" \
             -e LINXIRA_MIRROR="https://geo.mirror.pkgbuild.com" \
-            -e LINXIRA_REPO_URL="https://linxira-os.github.io/linxira-packages" \
+            -e LINXIRA_REPO_URL="https://linxira.github.io/linxira-packages" \
             -v "$GITHUB_WORKSPACE:/workspace" \
             -w /workspace/linxira-wsl \
             archlinux:latest bash -lc '

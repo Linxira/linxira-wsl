@@ -29,9 +29,9 @@ case "$fs_type" in
     ;;
 esac
 
-repo_url=${LINXIRA_REPO_URL:-https://linxira-os.github.io/linxira-packages}
+repo_url=${LINXIRA_REPO_URL:-https://linxira.github.io/linxira-packages}
 # 装进镜像的 [linxira] 必须指向公网 Pages, 不能沿用构建期的 file:// 仓库
-final_repo_url=${LINXIRA_FINAL_REPO_URL:-https://linxira-os.github.io/linxira-packages}
+final_repo_url=${LINXIRA_FINAL_REPO_URL:-https://linxira.github.io/linxira-packages}
 mirror_url=${LINXIRA_MIRROR:-https://mirrors.ustc.edu.cn/archlinux}
 version=${1:-$(date +%Y.%m.%d)}
 outdir=${OUTDIR:-out}
