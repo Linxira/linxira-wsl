@@ -23,6 +23,11 @@ which
 rsync
 dnsutils
 jq
+# AI-native runtime baseline: Node.js + npm for npm-distributed tools and
+# Bun-native agents (including @linxiraos/zeta). Preinstalled by ADR 0005.
+nodejs
+npm
+bun
 fastfetch
 openssh
 sudo

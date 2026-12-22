@@ -15,9 +15,12 @@ A pacstrap-produced rootfs (tar.gz) with no kernel/firmware/bootloader
 - `linxira-recovery-diagnostics` — evidence & repair planning (CLI + GUI)
 - `linxira-update`, `linxira-wiki`, `linxira-catalog`,
   `linxira-completion-agent`, `linxira-crash-watch`
+- `nodejs`, `npm`, `bun` — AI/npm ecosystem runtime baseline (Node.js + npm
+  for npm-distributed tools, Bun for Bun-native agents; effective from the
+  next WSL build, the 2026.12.04 archive predates it)
 
-Full manifest: `wsl-packages.x86_64` — 16 explicit entries, 356 installed packages
-after dependency resolution. The current 2026.12.04 release archive is
+Full manifest: `wsl-packages.x86_64` — 40 explicit entries; the build prints
+the resolved package count and sizes. The current 2026.12.04 release archive is
 599,142,158 bytes compressed.
 
 ## Usage
@@ -55,10 +58,10 @@ boundary, not a missing feature:
 - **Bio SDK** is never part of any default image. Install it from Bioconda,
   PyPI, or the upstream GitHub releases when you need it.
 
-For terminal work the upstream npm distribution is the right fit for WSL:
+Node.js, npm and Bun are preinstalled, so the upstream npm distribution works
+directly in WSL (the `@linxiraos/zeta` CLI runs on Bun):
 
 ```bash
-sudo pacman -S nodejs npm          # image ships no Node runtime
 npm i -g @linxiraos/zeta           # zetacode — coding agent CLI
 ```
 
@@ -102,8 +105,9 @@ Linxira OS 的 WSL2 发行版镜像：纯 CLI 工具链 + 可经 WSLg 显示的�
 - `linxira-config`（Config Hub CLI）—— 镜像源、网络、加固、工作区守护等系统配置
 - `linxira-recovery-diagnostics` —— 恢复诊断（CLI + GUI）
 - `linxira-update`、`linxira-wiki`、`linxira-catalog`、`linxira-completion-agent`、`linxira-crash-watch`
+- `nodejs`、`npm`、`bun` —— AI/npm 生态运行时基线（Node.js + npm 供 npm 分发的工具，Bun 供 Bun 原生 agent；下一次 WSL 构建起生效，2026.12.04 归档尚未包含）
 
-完整清单见 `wsl-packages.x86_64` —— 32 个显式条目,解析依赖后三百余个包
+完整清单见 `wsl-packages.x86_64` —— 40 个显式条目,解析依赖后三百余个包
 (安装体积/压缩体积以构建输出为准,脚本结尾会打印 `du -sh`)。证书栈是**硬要求**:
 `ca-certificates` 显式声明,构建脚本会断言根证书库存在且证书数量正常(缺失即构建失败)。
 
@@ -159,10 +163,9 @@ wsl --unregister linxira
 - **Bio SDK** 不进入任何默认镜像；需要时按上游 Bioconda、PyPI 或 GitHub Release
   说明安装。
 
-WSL 里需要终端版 Zeta 时，用上游 npm 分发：
+WSL 已预装 Node.js、npm 与 Bun，可直接使用上游 npm 分发（`@linxiraos/zeta` CLI 运行在 Bun 上）：
 
 ```bash
-sudo pacman -S nodejs npm          # 镜像不自带 Node
 npm i -g @linxiraos/zeta           # zetacode —— 编码 agent 命令行
 ```
 
