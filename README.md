@@ -80,7 +80,7 @@ other builds on the same machine — real incident).
 
 ## Releases
 
-Latest release: **2026.12.04** — [v2026.12.04](https://github.com/Linxira-OS/linxira-wsl/releases/tag/v2026.12.04)
+Latest release: **2026.12.04** — [v2026.12.04](https://github.com/Linxira/linxira-wsl/releases/tag/v2026.12.04)
 
 - File: `linxira-wsl-2026.12.04-x86_64.tar.gz`
 - Size: 599,142,158 bytes (~599 MB)
@@ -215,7 +215,7 @@ LINXIRA_REPO_URL=file://$HOME/linxira-build/linxira-packages OUTDIR=$HOME/linxir
 
 ## 版本
 
-当前发布：**2026.12.04** — [v2026.12.04](https://github.com/Linxira-OS/linxira-wsl/releases/tag/v2026.12.04)
+当前发布：**2026.12.04** — [v2026.12.04](https://github.com/Linxira/linxira-wsl/releases/tag/v2026.12.04)
 
 - 文件：`linxira-wsl-2026.12.04-x86_64.tar.gz`
 - 大小：599,142,158 字节（约 599 MB）

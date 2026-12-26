@@ -35,15 +35,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: Linxira-OS/linxira-wsl
+          repository: Linxira/linxira-wsl
           path: linxira-wsl
       - uses: actions/checkout@v4
         with:
-          repository: Linxira-OS/packages
+          repository: Linxira/packages
           path: packages
       - uses: actions/checkout@v4
         with:
-          repository: Linxira-OS/linxira-artwork
+          repository: Linxira/linxira-artwork
           path: linxira-artwork
       - name: Build and verify rootfs
         env:
