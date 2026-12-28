@@ -1,6 +1,6 @@
 # linxira-wsl · Agent 开发规范
 
-> **档位:B 内容仓** · 本仓是 **Linxira OS 的 WSL2 发行版镜像**(pacstrap 产出的 rootfs,纯 CLI 工具链 + 可经 WSLg 显示的 GUI 工具)。
+> **档位:B 内容仓** · 本仓是 **Linxira 的 WSL2 发行版镜像**(pacstrap 产出的 rootfs,纯 CLI 工具链 + 可经 WSLg 显示的 GUI 工具)。
 > 通用条款见工作区总纲 `f:\Linxira-OS\AGENTS.md`,发布与测试口径见
 > `linxira-os/docs/RELEASE_STANDARD.md`,本文件只写本仓特有事项,不复述通用条款。
 

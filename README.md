@@ -1,6 +1,6 @@
 # linxira-wsl
 
-Linxira OS as a WSL2 distribution: a CLI-first toolchain plus WSLg-capable
+Linxira as a WSL2 distribution: a CLI-first toolchain plus WSLg-capable
 GUI tools, for `wsl --import` / `wsl --install --from-file` on Windows.
 
 ## What is this
@@ -93,7 +93,7 @@ GitHub Releases carry `linxira-wsl-<YYYY.MM.DD>-x86_64.tar.gz` plus
 
 ## 简体中文
 
-Linxira OS 的 WSL2 发行版镜像：纯 CLI 工具链 + 可经 WSLg 显示的图形工具，
+Linxira 的 WSL2 发行版镜像：纯 CLI 工具链 + 可经 WSLg 显示的图形工具，
 供 Windows 侧 `wsl --import` / `wsl --install --from-file` 使用。
 
 ## 这是什么
